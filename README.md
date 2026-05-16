@@ -1,4 +1,6 @@
-## Hi there, my name is **Antek** 👋
+<align = "center>## Hi there, my name is **Antek** 👋</>
+
+
 
 <!--
 **billy-buldozer/billy-buldozer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
